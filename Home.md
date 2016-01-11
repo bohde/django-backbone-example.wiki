@@ -4,6 +4,7 @@ Welcome to the django-backbone-example wiki!
 # Install and Run
 
 - date: 2016.01.11 // add the page.
+- author: [hhstore](https://github.com/hhstore)
 
 
 
