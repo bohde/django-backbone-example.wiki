@@ -20,6 +20,9 @@ Welcome to the django-backbone-example wiki!
 ## use virtualenv, run server:
 
 ```bash
+
+cd backbone_example/
+
 # create virtual env
 virtualenv --python=python2.7 --no-site-packages ./py2env
 
